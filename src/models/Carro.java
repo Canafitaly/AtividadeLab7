@@ -1,4 +1,22 @@
-package Models;
+package models;
 
-public class Carro {
+public class Carro extends Veiculo{
+    private int portas;
+    private String tipocombustivel;
+
+    public int getPortas() {
+        return portas;
+    }
+
+    public void setPortas(int portas) {
+        this.portas = portas;
+    }
+
+    public String getTipocombustivel() {
+        return tipocombustivel;
+    }
+
+    public void setTipocombustivel(String tipocombustivel) {
+        this.tipocombustivel = tipocombustivel;
+    }
 }
